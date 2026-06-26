@@ -3,7 +3,7 @@
 
 <b>🚀 About Me</b>
 
-- 🎓 BCA 3rd-year student  
+- 🎓 BCA Graduate Studenet
 - 🤖 Focused on AI & Machine Learning  
 - 🧠 Learning Python & Data Analytics
 - 🛠️ Building real-world projects
